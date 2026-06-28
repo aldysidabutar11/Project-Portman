@@ -1,0 +1,10 @@
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State           PID
+  TCP    127.0.0.1:3000         0.0.0.0:0              LISTENING       18292
+  TCP    0.0.0.0:5173           0.0.0.0:0              LISTENING       19120
+  TCP    127.0.0.1:5432         0.0.0.0:0              LISTENING       7781
+  TCP    127.0.0.1:51000        93.184.216.34:443     ESTABLISHED     4242
+  TCP    [::]:6379              [::]:0                LISTENING       9231
+  TCP    malformed row

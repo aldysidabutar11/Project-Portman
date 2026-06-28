@@ -1,0 +1,9 @@
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.0.0.1:3000          0.0.0.0:*               LISTEN      18292/node
+tcp        0      0 0.0.0.0:5173            0.0.0.0:*               LISTEN      19120/vite
+tcp        0      0 127.0.0.1:5432          0.0.0.0:*               LISTEN      7781/postgres
+tcp        0      0 127.0.0.1:51000         93.184.216.34:443       ESTABLISHED 4242/node
+udp        0      0 0.0.0.0:68              0.0.0.0:*                           812/dhclient
+tcp6       0      0 ::1:6379                :::*                    LISTEN      9231/redis-server
+broken line here

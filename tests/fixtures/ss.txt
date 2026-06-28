@@ -1,0 +1,6 @@
+State      Recv-Q Send-Q Local Address:Port   Peer Address:Port  Process
+LISTEN     0      128         127.0.0.1:3000          0.0.0.0:*      users:(("node",pid=18292,fd=23))
+LISTEN     0      511               *:5173                *:*        users:(("vite",pid=19120,fd=18))
+LISTEN     0      244         127.0.0.1:5432          0.0.0.0:*      users:(("postgres",pid=7781,fd=7))
+garbage line with no useful columns
+LISTEN     0      128             [::1]:6379             [::]:*      users:(("redis-server",pid=9231,fd=6))

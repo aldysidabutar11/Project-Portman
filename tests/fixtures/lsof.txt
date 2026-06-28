@@ -1,0 +1,7 @@
+COMMAND   PID   USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    18292   user   23u  IPv4 0x1234567890abcdef      0t0  TCP 127.0.0.1:3000 (LISTEN)
+node    18292   user   24u  IPv6 0xabcdef1234567890      0t0  TCP [::1]:3000 (LISTEN)
+vite    19120   user   18u  IPv4 0x0000000000000001      0t0  TCP *:5173 (LISTEN)
+postgres 7781   user    7u  IPv4 0x0000000000000002      0t0  TCP 127.0.0.1:5432 (LISTEN)
+this is a totally broken line that should be skipped
+redis-server 9231 user  6u  IPv4 0x0000000000000003      0t0  TCP 127.0.0.1:6379 (LISTEN)
